@@ -1,0 +1,53 @@
+.icons{
+    display:flex;
+    gap:15px;
+    list-style:none;
+}
+
+.icons a{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    color:white;
+}
+
+.icons li:nth-child(1) a{
+    background:#1DA1F2;
+}
+
+.icons li:nth-child(2) a{
+    background:#1877F2;
+}
+
+.icons li:nth-child(3) a{
+    background:#FFFC00;
+    color:black;
+}
+
+.icons li:nth-child(4) a{
+    background:#E1306C;
+}
+
+#header{
+    display:flex;
+    align-items:center;
+}
+
+#header .icons{
+    margin-left:auto;
+}
+
+#header{
+    width: 100%;
+    border-bottom: 2px solid #e3690c;
+}
+
+
+p{
+   text-align: center;
+   
+}
